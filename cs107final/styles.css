@@ -1,0 +1,169 @@
+body {
+	font-family: Times New Roman;
+	background-color: #ccca78;
+	
+
+
+
+}
+
+
+.centering {
+	width: 800px;
+	margin-left: auto;
+	margin-right: auto;
+	background-color: #ccca78;
+	color: inherit;
+	text-decoration: none;
+	
+}
+
+
+
+H1 {
+
+	font-family: cursive;
+	background-color: #b3261e;
+	color: white;
+	text-align: center;
+	border-radius: 15px;
+}
+
+H2 {
+	
+	color: #b3261e;
+	text-align:center;
+	border-radius: 10px;
+	border: 7px double #b3261e;
+	width: fit-content;
+	margin: 0 auto;
+	padding: 10px 20px;
+	
+	
+}
+	
+H3 { 
+	color: white;
+	text-decoration: underline;
+	text-align: center;
+	border: ridge white;
+	width: fit-content;
+	margin: 0 auto;
+	padding: 10px 20px;
+	
+
+	
+
+}
+
+H4 { 
+	color: #fa3725;
+
+
+}
+
+li {
+	display: inline-block;
+	font-color: #fa3725;
+	style-list: none;
+	margin-top 10px;
+	margin-bottom 10px;
+	margin-left: auto;
+	margin-right: auto;
+	font-size: 26px;
+	margin: 22px;
+	
+
+}
+
+
+a:link {
+	color: #d66800;
+	text-decoration:none;
+}
+
+a:visited {
+	color: white;
+}
+
+a:hover {
+	color: #d4311c;
+	text-decoration:underline;
+}
+
+.frame {
+border: 4px dotted #b3261e;
+border-radius: 8px;
+padding: 8px,
+}
+
+.one{
+	background-color:#ccca78;
+	color:#9c5b00;
+	font-size: 20px;
+	border: 3px double white;
+	width: 1000px;
+	place-items: center;
+	text-align: center;
+	margin: 0 auto;
+	
+}
+.two{ 
+	background-color: white;
+	color: red;
+	text-align: center;
+	border-radius: 10px;
+	border: 3px double #b3261e;
+	width: fit-content;
+	margin: 0 auto;
+	padding: 10px 20px;
+
+}
+
+
+.pinkbox {
+	width: 200px;
+	background-color: LightPink;
+	height: 400px;
+}
+
+.small {
+	width: 240px;
+	height: auto;
+	margin-top 10px;
+	margin-bottom 10px;
+	margin-left: auto;
+	margin-right: auto;
+	margin: 22px;
+	
+}
+
+.menu {
+	list-style-image: url("images/bulletW_28.png");
+	
+	
+}
+
+.menu li {
+	display: list-item;
+	margin: 8px 0;
+}
+
+.menu > li {
+	color:red;
+	font-size: 22px;
+	font-weight: bold;
+}
+
+.menu ul {
+	list-style-image: none;
+	list-style-type: disc;
+}
+
+.menu ul li {
+	color: #785844;
+	font-size: 17px;
+	font-weight: normal;
+}
+	
+		
